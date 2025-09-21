@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles de Finca - Terranova Finca Digital</title>
+    <link rel="stylesheet" href="./src/css/dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="container">
+            <h1 id="farm-name-header">Cargando...</h1>
+            <nav>
+                <a href="dashboard.html" class="btn btn-secondary">Volver al Panel</a>
+                <button id="logout-btn" class="btn btn-secondary">Cerrar Sesión</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Sección de Ganadería -->
+        <section id="ganaderia" class="module-section">
+            <h2>Módulo de Ganadería</h2>
+            <div id="animals-list" class="card-grid">
+                <!-- Los animales se cargarán aquí -->
+                <p>Cargando animales...</p>
+            </div>
+            <div class="card add-new-card">
+                <h3>Añadir Nuevo Animal</h3>
+                <form id="add-animal-form">
+                    <div class="form-group">
+                        <label for="animal-code">Código/Identificador del Animal</label>
+                        <input type="text" id="animal-code" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="animal-breed">Raza</label>
+                        <input type="text" id="animal-breed">
+                    </div>
+                    <div class="form-group">
+                        <label for="animal-birth-date">Fecha de Nacimiento</label>
+                        <input type="date" id="animal-birth-date">
+                    </div>
+                    <div class="form-group">
+                        <label for="animal-weight">Peso (kg)</label>
+                        <input type="number" step="0.01" id="animal-weight">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Añadir Animal</button>
+                    <div id="animal-error-message" class="error-message"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Sección de Agricultura -->
+        <section id="agricultura" class="module-section">
+            <h2>Módulo de Agricultura</h2>
+            <div id="lots-list" class="card-grid">
+                <!-- Los lotes se cargarán aquí -->
+                <p>Cargando lotes...</p>
+            </div>
+            <div class="card add-new-card">
+                <h3>Añadir Nuevo Lote</h3>
+                <form id="add-lot-form">
+                    <div class="form-group">
+                        <label for="lot-name">Nombre del Lote</label>
+                        <input type="text" id="lot-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lot-area">Área (hectáreas)</label>
+                        <input type="number" step="0.0001" id="lot-area">
+                    </div>
+                    <div class="form-group">
+                        <label for="lot-crop-type">Tipo de Cultivo</label>
+                        <input type="text" id="lot-crop-type">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Añadir Lote</button>
+                    <div id="lot-error-message" class="error-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="dashboard-footer">
+        <div class="container">
+            <p>&copy; 2025 Terranova Finca Digital</p>
+        </div>
+    </footer>
+    <script src="./src/js/auth.js"></script>
+    <script src="./src/js/farm-details.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Terranova Finca Digital</title>
+    <link rel="stylesheet" href="./src/css/dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="container">
+            <h1>Panel de Control</h1>
+            <nav>
+                <button id="logout-btn" class="btn btn-secondary">Cerrar Sesión</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="farms-section">
+            <h2>Mis Fincas</h2>
+            <div id="farms-list" class="card-grid">
+                <!-- Las fincas se cargarán aquí dinámicamente -->
+                <p>Cargando fincas...</p>
+            </div>
+            <div class="card add-new-card">
+                <h3>Añadir Nueva Finca</h3>
+                <form id="add-farm-form">
+                    <div class="form-group">
+                        <label for="farm-name">Nombre de la Finca</label>
+                        <input type="text" id="farm-name" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Crear Finca</button>
+                    <div id="farm-error-message" class="error-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="dashboard-footer">
+        <div class="container">
+            <p>&copy; 2025 Terranova Finca Digital</p>
+        </div>
+    </footer>
+    <script src="./src/js/auth.js"></script>
+    <script src="./src/js/dashboard.js"></script>
+</body>
+</html>
